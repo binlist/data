@@ -5800,6 +5800,7 @@ iin_start,iin_end,number_length,number_luhn,scheme,brand,type,prepaid,country,ba
 622202,,,,unionpay,,debit,,CN,ICBC,,www.icbc.com.cn,+86 95588,Beijing
 622305,,,,unionpay,,debit,,CN,BANK OF NANJING,,www.njcb.com.cn,+86 96400,Nanjing
 622698,,,,unionpay,,debit,,CN,CHINA CITIC BANK,,bank.ecitic.com,+86 95558,
+628070,,,,unionpay,,debit,,DZ,ALGERIE POSTE,,www.poste.dz,+213 23 92 32 00,Algiers
 651621,,,,discover,,credit,,US,DISCOVER,,,8003472683,
 655066,,,,discover,,credit,,US,DISCOVER,,,8003472683,
 659524,,,,discover,,credit,,US,DISCOVER,,,8003472683,
