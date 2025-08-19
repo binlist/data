@@ -1,4 +1,4 @@
-# binlist-data
+# repo binlist-data
 
 This repository is part of https://binlist.net where it constitutes roughly 2
 % of the data.
@@ -18,7 +18,7 @@ the "Bank Identification Numbers" ([BIN][BIN]).
 
 ## Related projects
 
-- [Binlist.net client (JavaScript)](https://github.com/paylike/binlookup)
+- delete[Binlist.net client (JavaScript)](https://github.com/paylike/binlookup)
 - [Luhn (ISO/IEC 7812-1) checker and algorithm](https://github.com/paylike/luhn)
 - [ISO 3166-1 (country) codes](https://github.com/srcagency/iso-3166-1-codes)
 - [Map of countries to currencies](https://github.com/srcagency/country-currencies)
